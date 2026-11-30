@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="emerald">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aarav & Meera | Wedding Invitation</title>
+<meta name="description" content="You are invited to the wedding of Aarav & Meera, 14 February 2027, Udaipur.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Jost:wght@300;400;500&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="locked">
+
+<!-- Curtain reveal -->
+<div class="curtain" id="curtain" role="dialog" aria-label="Open invitation">
+  <div class="panel left"></div><div class="panel right"></div>
+  <div class="seal-wrap">
+    <p class="curtain-names script" id="curtainNames"></p>
+    <p>request the pleasure of your company</p>
+    <button class="seal" id="openBtn" aria-label="Open invitation">Open<br>Invitation</button>
+  </div>
+</div>
+
+<!-- Nav -->
+<nav class="nav" aria-label="Main">
+  <a href="#hero" class="nav-logo script" id="navLogo"></a>
+  <div class="nav-links">
+    <a href="#story">Story</a><a href="#events">Events</a><a href="#venue">Venue</a><a href="#gallery">Gallery</a><a href="#rsvp">RSVP</a>
+  </div>
+</nav>
+
+<!-- Hero -->
+<header class="hero" id="hero">
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="hero-inner">
+    <p class="hero-pre">Together with their families</p>
+    <h1 class="script" id="heroNames"></h1>
+    <div class="ornament"><span></span><i>&#10053;</i><span></span></div>
+    <p class="hero-date" id="heroDate"></p>
+    <p class="hero-place" id="heroPlace"></p>
+  </div>
+  <a href="#countdown" class="scroll-cue" aria-label="Scroll down"></a>
+</header>
+
+<!-- Countdown -->
+<section class="countdown" id="countdown">
+  <h2>Counting down to forever</h2>
+  <div class="count-grid" id="countGrid" aria-live="off"></div>
+</section>
+
+<!-- Story -->
+<section class="section" id="story">
+  <h2>Our story</h2>
+  <div class="ornament"><span></span><i>&#10053;</i><span></span></div>
+  <div class="timeline" id="timeline"></div>
+</section>
+
+<!-- Events -->
+<section class="section tinted" id="events">
+  <h2>Celebrations</h2>
+  <div class="ornament"><span></span><i>&#10053;</i><span></span></div>
+  <div class="events" id="eventGrid"></div>
+</section>
+
+<!-- Venue -->
+<section class="section" id="venue">
+  <h2>The venue</h2>
+  <div class="ornament"><span></span><i>&#10053;</i><span></span></div>
+  <p class="lead" id="venueText"></p>
+  <div class="map"><iframe id="mapFrame" title="Venue map" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+  <p class="center"><a class="btn" id="directions" target="_blank" rel="noopener">Get directions</a></p>
+  <p class="center small" id="contact"></p>
+</section>
+
+<!-- Gallery -->
+<section class="section tinted" id="gallery">
+  <h2>Moments</h2>
+  <div class="ornament"><span></span><i>&#10053;</i><span></span></div>
+  <div class="masonry" id="masonry"></div>
+</section>
+<div class="lightbox" id="lightbox" hidden><button aria-label="Close">&times;</button><img alt=""></div>
+
+<!-- RSVP -->
+<section class="section" id="rsvp">
+  <h2>Will you join us?</h2>
+  <div class="ornament"><span></span><i>&#10053;</i><span></span></div>
+  <form class="rsvp" id="rsvpForm">
+    <label>Your name<input name="name" required autocomplete="name"></label>
+    <label>Number of guests
+      <select name="guests"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select>
+    </label>
+    <fieldset><legend>Attending?</legend>
+      <label class="radio"><input type="radio" name="attending" value="Yes" checked> Joyfully accept</label>
+      <label class="radio"><input type="radio" name="attending" value="No"> Regretfully decline</label>
+    </fieldset>
+    <label>A message for the couple<textarea name="message" rows="3"></textarea></label>
+    <button class="btn solid" type="submit">Send RSVP</button>
+  </form>
+  <div class="thanks" id="thanks" hidden>
+    <p class="script">Thank you!</p>
+    <p>Your response has been received. We can't wait to celebrate with you.</p>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <p class="script" id="hashtag"></p>
+  <p>With love and gratitude, we thank you for being part of our story.</p>
+  <p class="small">Designed by [Your Studio Name]</p>
+</footer>
+
+<!-- Floating controls -->
+<div class="dock">
+  <button id="musicBtn" aria-pressed="false" aria-label="Toggle background music" title="Music">&#9835;</button>
+  <div class="themes" role="group" aria-label="Colour theme">
+    <button data-t="emerald" style="--c:#0f4a3c" aria-label="Emerald theme"></button>
+    <button data-t="burgundy" style="--c:#6d1a2e" aria-label="Burgundy theme"></button>
+    <button data-t="blush" style="--c:#c98a8f" aria-label="Blush theme"></button>
+  </div>
+</div>
+<audio id="bgm" loop preload="none"></audio>
+
+<script src="js/script.js"></script>
+</body>
+</html>
